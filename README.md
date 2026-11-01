@@ -48,6 +48,29 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26305.015223 - 2026-11-01
+
+- ISACA_AAIA_2026: 210,587 questions, built 2026-11-01
+- ISACA_AAIR_2025: 263,034 questions, built 2026-11-01
+- ISACA_AAISM_2026: 264,100 questions, built 2026-11-01
+- ISACA_CCOA_2026: 263,482 questions, built 2026-11-01
+- ISACA_CDPSE_2025: 264,821 questions, built 2026-11-01
+- ISACA_CGEIT_2020: 265,109 questions, built 2026-11-01
+- ISACA_CISA_2024: 272,068 questions, built 2026-11-01
+- ISACA_CISM_2026: 292,606 questions, built 2026-11-01
+- ISACA_CRISC_2025: 283,974 questions, built 2026-11-01
+- ISC2_AISC_2026: 347,301 questions, built 2026-11-01
+- ISC2_CCSP_2026: 386,814 questions, built 2026-11-01
+- ISC2_CC_2026: 277,564 questions, built 2026-11-01
+- ISC2_CGRC_2024: 130,148 questions, built 2026-11-01
+- ISC2_CISSP_2024: 216,687 questions, built 2026-11-01
+- ISC2_CISSP_2027: 481,913 questions, built 2026-11-01
+- ISC2_CSSLP_2023: 250,560 questions, built 2026-11-01
+- ISC2_ISSAP_2025: 245,363 questions, built 2026-11-01
+- ISC2_ISSEP_2025: 380,717 questions, built 2026-11-01
+- ISC2_ISSMP_2025: 336,154 questions, built 2026-11-01
+- ISC2_SSCP_2025: 362,767 questions, built 2026-11-01
+
 ### 26301.200056 - 2026-10-29
 
 - First release in this repository: all 30 question pools (ISC2, ISACA, CompTIA and EC-Council exams).
