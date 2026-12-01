@@ -48,6 +48,11 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26334.2246 - 2026-11-30
+
+- ISACA_CISM_2024: 292,606 questions, built 2026-11-30
+- ISACA_CISM_2026: 627,638 questions, built 2026-11-30
+
 ### 26305.015223 - 2026-11-01
 
 - ISACA_AAIA_2026: 210,587 questions, built 2026-11-01
