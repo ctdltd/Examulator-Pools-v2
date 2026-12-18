@@ -48,6 +48,12 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26352.03 - 2026-12-18
+
+- ISACA_CCA_2026: 127,059 questions, built 2026-12-17
+- ISACA_CCP_2026: 164,563 questions, built 2026-12-17
+- ISACA_CCS_2027: 112,973 questions, built 2026-12-17
+
 ### 26352.02 - 2026-12-18
 
 - COMPTIA_CYSAPLUS_2026: 110,880 questions, built 2026-12-17
