@@ -48,6 +48,15 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26352.02 - 2026-12-18
+
+- COMPTIA_CYSAPLUS_2026: 110,880 questions, built 2026-12-17
+- COMPTIA_PENTESTPLUS_2024: 129,737 questions, built 2026-12-17
+- COMPTIA_SECAIPLUS_2026: 58,366 questions, built 2026-12-17
+- COMPTIA_SECOTPLUS_2026: 95,175 questions, built 2026-12-17
+- COMPTIA_SECURITYPLUS_2026: 201,266 questions, built 2026-12-17
+- COMPTIA_SECURITYX_2024: 271,951 questions, built 2026-12-17
+
 ### 26352.0728 - 2026-12-18
 
 - ISACA_AAIA_2026: 210,587 questions, built 2026-12-17
