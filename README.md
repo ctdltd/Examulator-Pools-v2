@@ -48,6 +48,16 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26353.05 - 2026-12-19
+
+- IAPP_AIGP_2026: 40,818 questions, built 2026-12-17
+- IAPP_CIPM_2025: 37,401 questions, built 2026-12-17
+- IAPP_CIPPA_2025: 26,531 questions, built 2026-12-17
+- IAPP_CIPPC_2025: 28,186 questions, built 2026-12-17
+- IAPP_CIPPE_2025: 36,386 questions, built 2026-12-17
+- IAPP_CIPPUS_2025: 43,302 questions, built 2026-12-17
+- IAPP_CIPT_2025: 36,791 questions, built 2026-12-17
+
 ### 26352.04 - 2026-12-18
 
 - EC-COUNCIL_CCISO_2026: 189,244 questions, built 2026-12-17
