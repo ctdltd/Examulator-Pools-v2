@@ -48,6 +48,17 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26352.04 - 2026-12-18
+
+- EC-COUNCIL_CCISO_2026: 189,244 questions, built 2026-12-17
+- EC-COUNCIL_CEH_2026: 102,531 questions, built 2026-12-17
+- EC-COUNCIL_CHFI_2024: 242,837 questions, built 2026-12-17
+- EC-COUNCIL_CND_2024: 160,279 questions, built 2026-12-17
+- EC-COUNCIL_CPENT_2025: 58,222 questions, built 2026-12-17
+- EC-COUNCIL_CSA_2025: 74,932 questions, built 2026-12-17
+- EC-COUNCIL_CTIA_2024: 47,072 questions, built 2026-12-17
+- EC-COUNCIL_ECIH_2024: 60,375 questions, built 2026-12-17
+
 ### 26352.03 - 2026-12-18
 
 - ISACA_CCA_2026: 127,059 questions, built 2026-12-17
