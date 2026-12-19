@@ -48,6 +48,11 @@ Newest first. Each release lists the pools it updated.
 
 <!-- changelog -->
 
+### 26353.06 - 2026-12-19
+
+- CSA_CCSK_2024: 40,303 questions, built 2026-12-17
+- CSA_CCSKPLUS_2024: 53,565 questions, built 2026-12-17
+
 ### 26353.05 - 2026-12-19
 
 - IAPP_AIGP_2026: 40,818 questions, built 2026-12-17
